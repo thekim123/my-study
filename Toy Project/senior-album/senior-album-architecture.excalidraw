@@ -149,164 +149,6 @@
 			"rawText": ""
 		},
 		{
-			"id": "el2ea8af89157d33",
-			"type": "rectangle",
-			"x": 47.392498221823416,
-			"y": 44.01075017781767,
-			"width": 300,
-			"height": 90,
-			"angle": 0,
-			"strokeColor": "#6b7483",
-			"backgroundColor": "#eceef2",
-			"fillStyle": "solid",
-			"strokeWidth": 1,
-			"strokeStyle": "solid",
-			"roughness": 1,
-			"opacity": 100,
-			"groupIds": [
-				"g_보호자·직원2030"
-			],
-			"frameId": null,
-			"roundness": {
-				"type": 3
-			},
-			"seed": 369140571,
-			"version": 77,
-			"versionNonce": 1945644251,
-			"isDeleted": false,
-			"boundElements": [
-				{
-					"id": "elb439562d608145",
-					"type": "arrow"
-				}
-			],
-			"updated": 1796025155362,
-			"link": null,
-			"locked": false,
-			"index": "a5",
-			"hasTextLink": false
-		},
-		{
-			"id": "el7426f880e360dd",
-			"type": "image",
-			"x": 62.392498221823416,
-			"y": 68.01075017781767,
-			"width": 42,
-			"height": 42,
-			"angle": 0,
-			"strokeColor": "transparent",
-			"backgroundColor": "transparent",
-			"fillStyle": "solid",
-			"strokeWidth": 1,
-			"strokeStyle": "solid",
-			"roughness": 0,
-			"opacity": 100,
-			"groupIds": [
-				"g_보호자·직원2030"
-			],
-			"frameId": null,
-			"roundness": null,
-			"seed": 1796035740,
-			"version": 77,
-			"versionNonce": 345043483,
-			"isDeleted": false,
-			"boundElements": [],
-			"updated": 1796025155362,
-			"link": null,
-			"locked": false,
-			"fileId": "20b4b3a831dcba65e136b373d598a9f1cd859663",
-			"status": "error",
-			"scale": [
-				1,
-				1
-			],
-			"crop": null,
-			"index": "a6",
-			"hasTextLink": false
-		},
-		{
-			"id": "PPiBfAXe",
-			"type": "text",
-			"x": 116.39249822182342,
-			"y": 66.57075017781767,
-			"width": 96.19358825683594,
-			"height": 24.375,
-			"angle": 0,
-			"strokeColor": "#1b2230",
-			"backgroundColor": "transparent",
-			"fillStyle": "solid",
-			"strokeWidth": 1,
-			"strokeStyle": "solid",
-			"roughness": 0,
-			"opacity": 100,
-			"groupIds": [
-				"g_보호자·직원2030"
-			],
-			"frameId": null,
-			"roundness": null,
-			"seed": 1033639717,
-			"version": 76,
-			"versionNonce": 528611003,
-			"isDeleted": false,
-			"boundElements": [],
-			"updated": 1796025155362,
-			"link": null,
-			"locked": false,
-			"text": "보호자·직원",
-			"originalText": "보호자·직원",
-			"fontSize": 19.5,
-			"fontFamily": 2,
-			"textAlign": "left",
-			"verticalAlign": "top",
-			"containerId": null,
-			"lineHeight": 1.25,
-			"autoResize": true,
-			"index": "a7",
-			"hasTextLink": false,
-			"rawText": ""
-		},
-		{
-			"id": "cLqWopaG",
-			"type": "text",
-			"x": 116.39249822182342,
-			"y": 94.83075017781766,
-			"width": 80.48419189453125,
-			"height": 20.625,
-			"angle": 0,
-			"strokeColor": "#5c6675",
-			"backgroundColor": "transparent",
-			"fillStyle": "solid",
-			"strokeWidth": 1,
-			"strokeStyle": "solid",
-			"roughness": 0,
-			"opacity": 100,
-			"groupIds": [
-				"g_보호자·직원2030"
-			],
-			"frameId": null,
-			"roundness": null,
-			"seed": 1823296039,
-			"version": 76,
-			"versionNonce": 2066311003,
-			"isDeleted": false,
-			"boundElements": [],
-			"updated": 1796025155362,
-			"link": null,
-			"locked": false,
-			"text": "웹 브라우저",
-			"originalText": "웹 브라우저",
-			"fontSize": 16.5,
-			"fontFamily": 2,
-			"textAlign": "left",
-			"verticalAlign": "top",
-			"containerId": null,
-			"lineHeight": 1.25,
-			"autoResize": true,
-			"index": "a8",
-			"hasTextLink": false,
-			"rawText": ""
-		},
-		{
 			"id": "eld35e118a0a4fe1",
 			"type": "image",
 			"x": 139.5539843520462,
@@ -454,11 +296,11 @@
 			"frameId": null,
 			"roundness": null,
 			"seed": 1243862423,
-			"version": 224,
-			"versionNonce": 1318121691,
+			"version": 225,
+			"versionNonce": 939631419,
 			"isDeleted": false,
 			"boundElements": [],
-			"updated": 1796025194227,
+			"updated": 1796027349436,
 			"link": null,
 			"locked": false,
 			"points": [
@@ -472,14 +314,7 @@
 				]
 			],
 			"lastCommittedPoint": null,
-			"startBinding": {
-				"elementId": "el2ea8af89157d33",
-				"mode": "orbit",
-				"fixedPoint": [
-					0.5001,
-					1
-				]
-			},
+			"startBinding": null,
 			"endBinding": {
 				"elementId": "eld35e118a0a4fe1",
 				"mode": "orbit",
@@ -4561,6 +4396,284 @@
 			"hasTextLink": false,
 			"rawText": "외부 백업 저장소",
 			"link": null
+		},
+		{
+			"type": "text",
+			"version": 989,
+			"versionNonce": 2131903413,
+			"isDeleted": false,
+			"id": "CTgPwTZF",
+			"fillStyle": "solid",
+			"strokeWidth": 1,
+			"strokeStyle": "solid",
+			"roughness": 1,
+			"opacity": 100,
+			"angle": 0,
+			"x": 121.51257501192345,
+			"y": 87.46459865899135,
+			"strokeColor": "#000000",
+			"backgroundColor": "white",
+			"width": 55.199981689453125,
+			"height": 25,
+			"seed": 1542498517,
+			"groupIds": [
+				"Sa1IO243tSizxtJXfb3Gu"
+			],
+			"boundElements": [],
+			"updated": 1796027371881,
+			"locked": false,
+			"fontSize": 20,
+			"fontFamily": 1,
+			"text": "보호자",
+			"baseline": 18,
+			"textAlign": "left",
+			"verticalAlign": "top",
+			"containerId": null,
+			"originalText": "보호자",
+			"index": "b1Q",
+			"frameId": null,
+			"roundness": null,
+			"hasTextLink": false,
+			"rawText": "보호자",
+			"autoResize": true,
+			"lineHeight": 1.25
+		},
+		{
+			"type": "line",
+			"version": 1287,
+			"versionNonce": 1004143893,
+			"isDeleted": false,
+			"id": "MeHa1tAW02mu3cBqHqq6J",
+			"fillStyle": "cross-hatch",
+			"strokeWidth": 2,
+			"strokeStyle": "solid",
+			"roughness": 0,
+			"opacity": 100,
+			"angle": 0,
+			"x": 118.72535436341605,
+			"y": 77.81167264901262,
+			"strokeColor": "#000000",
+			"backgroundColor": "#ced4da",
+			"width": 49.26942071813747,
+			"height": 43.87300421060919,
+			"seed": 1978582581,
+			"groupIds": [
+				"2aF2LwSRQmT2VCIRXO8bU",
+				"Sa1IO243tSizxtJXfb3Gu"
+			],
+			"boundElements": [],
+			"updated": 1796027371881,
+			"link": null,
+			"locked": false,
+			"startBinding": null,
+			"endBinding": null,
+			"lastCommittedPoint": null,
+			"startArrowhead": null,
+			"endArrowhead": null,
+			"points": [
+				[
+					0,
+					0
+				],
+				[
+					5.518175120431392,
+					-29.072472669680792
+				],
+				[
+					23.649321944705985,
+					-43.87300421060919
+				],
+				[
+					41.780468768980576,
+					-32.244015142736835
+				],
+				[
+					49.26942071813747,
+					-3.0188078795298896
+				],
+				[
+					0,
+					0
+				]
+			],
+			"index": "b1R",
+			"frameId": null,
+			"roundness": {
+				"type": 2
+			},
+			"hasTextLink": false,
+			"polygon": false
+		},
+		{
+			"type": "ellipse",
+			"version": 1024,
+			"versionNonce": 14850677,
+			"isDeleted": false,
+			"id": "OW27pI0k7a797ufbU-uxX",
+			"fillStyle": "cross-hatch",
+			"strokeWidth": 2,
+			"strokeStyle": "solid",
+			"roughness": 0,
+			"opacity": 100,
+			"angle": 0,
+			"x": 131.17922519973172,
+			"y": 11.120624863156195,
+			"strokeColor": "#000000",
+			"backgroundColor": "#ced4da",
+			"width": 25.225943407686408,
+			"height": 22.072700481725683,
+			"seed": 1493317525,
+			"groupIds": [
+				"2aF2LwSRQmT2VCIRXO8bU",
+				"Sa1IO243tSizxtJXfb3Gu"
+			],
+			"boundElements": [],
+			"updated": 1796027371881,
+			"link": null,
+			"locked": false,
+			"index": "b1S",
+			"frameId": null,
+			"roundness": null,
+			"hasTextLink": false
+		},
+		{
+			"type": "text",
+			"version": 1034,
+			"versionNonce": 303841589,
+			"isDeleted": false,
+			"id": "r7RGX9SO",
+			"fillStyle": "solid",
+			"strokeWidth": 1,
+			"strokeStyle": "solid",
+			"roughness": 1,
+			"opacity": 100,
+			"angle": 0,
+			"x": 219.84610712702045,
+			"y": 86.63193568543605,
+			"strokeColor": "#000000",
+			"backgroundColor": "white",
+			"width": 36.79998779296875,
+			"height": 25,
+			"seed": 1640149211,
+			"groupIds": [
+				"p8IhIoeFUGBlAJuz42Aq1"
+			],
+			"boundElements": [],
+			"updated": 1796027372590,
+			"locked": false,
+			"fontSize": 20,
+			"fontFamily": 1,
+			"text": "직원",
+			"baseline": 18,
+			"textAlign": "left",
+			"verticalAlign": "top",
+			"containerId": null,
+			"originalText": "직원",
+			"index": "b1T",
+			"frameId": null,
+			"roundness": null,
+			"hasTextLink": false,
+			"rawText": "직원",
+			"autoResize": true,
+			"lineHeight": 1.25
+		},
+		{
+			"type": "line",
+			"version": 1333,
+			"versionNonce": 667439765,
+			"isDeleted": false,
+			"id": "CrMKHnL54686Tv6Qg7Wub",
+			"fillStyle": "cross-hatch",
+			"strokeWidth": 2,
+			"strokeStyle": "solid",
+			"roughness": 0,
+			"opacity": 100,
+			"angle": 0,
+			"x": 217.05888647851305,
+			"y": 76.97900967545732,
+			"strokeColor": "#000000",
+			"backgroundColor": "#ced4da",
+			"width": 49.26942071813747,
+			"height": 43.87300421060919,
+			"seed": 1166925179,
+			"groupIds": [
+				"SaViLlEpJckXLG6ozqkBT",
+				"p8IhIoeFUGBlAJuz42Aq1"
+			],
+			"boundElements": [],
+			"updated": 1796027372590,
+			"link": null,
+			"locked": false,
+			"startBinding": null,
+			"endBinding": null,
+			"lastCommittedPoint": null,
+			"startArrowhead": null,
+			"endArrowhead": null,
+			"points": [
+				[
+					0,
+					0
+				],
+				[
+					5.518175120431392,
+					-29.072472669680792
+				],
+				[
+					23.649321944705985,
+					-43.87300421060919
+				],
+				[
+					41.780468768980576,
+					-32.244015142736835
+				],
+				[
+					49.26942071813747,
+					-3.0188078795298896
+				],
+				[
+					0,
+					0
+				]
+			],
+			"index": "b1U",
+			"frameId": null,
+			"roundness": {
+				"type": 2
+			},
+			"hasTextLink": false,
+			"polygon": false
+		},
+		{
+			"type": "ellipse",
+			"version": 1070,
+			"versionNonce": 1152071669,
+			"isDeleted": false,
+			"id": "UHSVIdKzmzZpIO_GB55G1",
+			"fillStyle": "cross-hatch",
+			"strokeWidth": 2,
+			"strokeStyle": "solid",
+			"roughness": 0,
+			"opacity": 100,
+			"angle": 0,
+			"x": 229.51275731482872,
+			"y": 10.287961889600894,
+			"strokeColor": "#000000",
+			"backgroundColor": "#ced4da",
+			"width": 25.225943407686408,
+			"height": 22.072700481725683,
+			"seed": 747271707,
+			"groupIds": [
+				"SaViLlEpJckXLG6ozqkBT",
+				"p8IhIoeFUGBlAJuz42Aq1"
+			],
+			"boundElements": [],
+			"updated": 1796027372590,
+			"link": null,
+			"locked": false,
+			"index": "b1V",
+			"frameId": null,
+			"roundness": null,
+			"hasTextLink": false
 		}
 	],
 	"appState": {
@@ -4581,10 +4694,10 @@
 		"currentItemEndArrowhead": "arrow",
 		"currentItemArrowType": "round",
 		"currentItemFrameRole": null,
-		"scrollX": 395.0011775352974,
-		"scrollY": 373.20957601781174,
+		"scrollX": 284.52755239423925,
+		"scrollY": 180.1422411108152,
 		"zoom": {
-			"value": 0.480407
+			"value": 1.182201
 		},
 		"currentItemRoundness": "round",
 		"gridSize": 20,
@@ -4628,22 +4741,6 @@
 			"size": {
 				"height": 159,
 				"width": 194
-			},
-			"hasSVGwithBitmap": false,
-			"shouldScale": true,
-			"pdfPageViewProps": null,
-			"renderScale": null,
-			"version": 2
-		},
-		"20b4b3a831dcba65e136b373d598a9f1cd859663": {
-			"mimeType": "image/svg+xml",
-			"id": "20b4b3a831dcba65e136b373d598a9f1cd859663",
-			"dataURL": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIGZpbGw9IiM0Mjg1RjQiIHJvbGU9ImltZyIgdmlld0JveD0iMCAwIDI0IDI0IiB3aWR0aD0iMjQiIGhlaWdodD0iMjQiPjx0aXRsZT5Hb29nbGUgQ2hyb21lPC90aXRsZT48cGF0aCBkPSJNMTIgMEM4LjIxIDAgNC44MzEgMS43NTcgMi42MzIgNC41MDFsMy45NTMgNi44NDhBNS40NTQgNS40NTQgMCAwIDEgMTIgNi41NDVoMTAuNjkxQTEyIDEyIDAgMCAwIDEyIDB6TTEuOTMxIDUuNDdBMTEuOTQzIDExLjk0MyAwIDAgMCAwIDEyYzAgNi4wMTIgNC40MiAxMC45OTEgMTAuMTg5IDExLjg2NGwzLjk1My02Ljg0N2E1LjQ1IDUuNDUgMCAwIDEtNi44NjUtMi4yOXptMTMuMzQyIDIuMTY2YTUuNDQ2IDUuNDQ2IDAgMCAxIDEuNDUgNy4wOWwuMDAyLjAwMWgtLjAwMmwtNS4zNDQgOS4yNTdjLjIwNi4wMS40MTMuMDE2LjYyMS4wMTYgNi42MjcgMCAxMi01LjM3MyAxMi0xMiAwLTEuNTQtLjI5LTMuMDExLS44MTgtNC4zNjR6TTEyIDE2LjM2NGE0LjM2NCA0LjM2NCAwIDEgMSAwLTguNzI4IDQuMzY0IDQuMzY0IDAgMCAxIDAgOC43MjhaIi8+PC9zdmc+",
-			"created": 1796026908563,
-			"loadedFromCache": false,
-			"size": {
-				"height": 24,
-				"width": 24
 			},
 			"hasSVGwithBitmap": false,
 			"shouldScale": true,
